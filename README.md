@@ -1,4 +1,10 @@
-## Hi there 👋
+<p align="center"><img width="597" height="335" alt="images" src="https://github.com/user-attachments/assets/f9938a3c-39e7-4f6b-908a-393949b16aea" /></p>
+
+
+<p align="center">27 year old who may or may not be queer</p>
+<p align="center">born to die</p>
+<p align="center">world is a fuck</p>
+<p align="center">kill 'em all 1989</p>
 
 <!--
 **modusvivendii/modusvivendii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
